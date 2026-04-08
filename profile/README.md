@@ -18,7 +18,7 @@
   | Project | Description |
   |---------|-------------|
   | [miniF2F-rocq](https://github.com/LLM4Rocq/miniF2F-rocq) | Rocq translation of the miniF2F benchmark (from Lean/Isabelle) — [arXiv:2503.04763](https://arxiv.org/abs/2503.04763) |
-  | [Putnam2025-Rocq](https://github.com/LLM4Rocq/Putnam2025-Rocq) | 2025 Putnam Competition — all 12 problems formalized and proved — [arXiv:2603.20405](https://arxiv.org/abs/2603.20405) |
+  | [Putnam2025-Rocq](https://github.com/LLM4Rocq/Putnam2025-Rocq) | 2025 Putnam Competition — 10/12 problems formalized and proved — [arXiv:2603.20405](https://arxiv.org/abs/2603.20405) |
 
   ## Research Projects
 
