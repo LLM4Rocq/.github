@@ -9,21 +9,16 @@
   | Project | Description |
   |---------|-------------|
   | [Pytanque](https://github.com/LLM4Rocq/pytanque) | Python API for lightweight communication with Rocq via coq-lsp — backbone of the other tools |
-  | [Rocq-MCP](https://github.com/LLM4Rocq/rocq-mcp) | MCP server that gives AI agents direct access to the Rocq prover: compile, step through proofs, query the
-  environment, and verify results |
-  | [Rocq Skills](https://github.com/LLM4Rocq/rocq-skills) | Host-agnostic workflow pack (Claude Code, Codex, Gemini CLI, Cursor, …) with prove / review / golf loops,
-  library search, and safety guardrails |
-  | [rocq-ml-toolbox](https://github.com/LLM4Rocq/rocq-ml-toolbox) | Scalable inference server, proof/AST parser, Docker helpers, and safe proof-checking for ML training
-  pipelines |
+  | [Rocq-MCP](https://github.com/LLM4Rocq/rocq-mcp) | MCP server that gives AI agents direct access to the Rocq prover: compile, step through proofs, query the environment, and verify results |
+  | [Rocq Skills](https://github.com/LLM4Rocq/rocq-skills) | Host-agnostic workflow pack (Claude Code, Codex, Gemini CLI, Cursor, …) with prove / review / golf loops, library search, and safety guardrails |
+  | [rocq-ml-toolbox](https://github.com/LLM4Rocq/rocq-ml-toolbox) | Scalable inference server, proof/AST parser, Docker helpers, and safe proof-checking for ML training pipelines |
 
   ## Benchmarks & Results
 
   | Project | Description |
   |---------|-------------|
-  | [miniF2F-rocq](https://github.com/LLM4Rocq/miniF2F-rocq) | Rocq translation of the miniF2F benchmark (from Lean/Isabelle) —
-  [arXiv:2503.04763](https://arxiv.org/abs/2503.04763) |
-  | [Putnam2025-Rocq](https://github.com/LLM4Rocq/Putnam2025-Rocq) | 2025 Putnam Competition — all 12 problems formalized and proved —
-  [arXiv:2603.20405](https://arxiv.org/abs/2603.20405) |
+  | [miniF2F-rocq](https://github.com/LLM4Rocq/miniF2F-rocq) | Rocq translation of the miniF2F benchmark (from Lean/Isabelle) — [arXiv:2503.04763](https://arxiv.org/abs/2503.04763) |
+  | [Putnam2025-Rocq](https://github.com/LLM4Rocq/Putnam2025-Rocq) | 2025 Putnam Competition — all 12 problems formalized and proved — [arXiv:2603.20405](https://arxiv.org/abs/2603.20405) |
 
   ## Research Projects
 
