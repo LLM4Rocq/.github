@@ -32,8 +32,14 @@
   ## Publications
 
   - **NLIR: Natural Language Intermediate Representation for Mechanized Theorem Proving**
-    Teodorescu, Baudart, Gallego Arias, Lelarge. *NeurIPS 2024 Workshop MATH-AI.*
+    Teodorescu, Baudart, Gallego Arias, Lelarge. *NeurIPS 2024 Workshop MATH-AI.* [HAL](https://hal.science/hal-04886208)
   - **MiniF2F in Rocq: Automatic Translation Between Proof Assistants — A Case Study**
-    Viennot, Baudart, Gallego Arias, Lelarge. *NeurIPS 2025 Workshop MATH-AI.*
+    Viennot, Baudart, Gallego Arias, Lelarge. *NeurIPS 2025 Workshop MATH-AI.* [arXiv:2503.04763](https://arxiv.org/abs/2503.04763)
+  - **Babel-Formal: Translation of Proofs between Lean and Rocq**
+    Stoskopf, Cohen, Tabareau. *NeurIPS 2025 Workshop MATH-AI.* [HAL](https://hal.science/hal-05342510/)
+  - **Tacq: Context Aware Tactic Recommendation for Rocq**
+    Viennot, Baudart, Gallego Arias, Lelarge, Stoskopf. *JFLA 2026.* [HAL](https://ens-lyon.hal.science/hal-05428141v1)
+  - **LLM4Docq: Bootstrapping Documentation for MathComp with LLMs and Expert Feedback**
+    Stoskopf, Viennot, Cohen. *Rocqshop@ITP 2025.* [Abstract](https://coq-workshop.gitlab.io/2025/files/EA9.pdf)
   - **Putnam 2025 — Rocq Formalization**
     [arXiv:2603.20405](https://arxiv.org/abs/2603.20405)
