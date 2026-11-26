@@ -10,7 +10,7 @@
   |---------|-------------|
   | [Pytanque](https://github.com/LLM4Rocq/pytanque) | Python API for lightweight communication with Rocq via coq-lsp — backbone of the other tools |
   | [Rocq-MCP](https://github.com/LLM4Rocq/rocq-mcp) | MCP server that gives AI agents direct access to the Rocq prover: compile, step through proofs, query the environment, and verify results |
-  | [rocq-mcp-evolve](https://github.com/LLM4Rocq/rocq-mcp-evolve) | Minimal MCP server written in OCaml on the Rocq runtime API: live proof sessions with step / try / rollback, automation finishers, and whole-file checking — outperforms Rocq-MCP on miniF2F-Rocq ([dashboard](https://llm4rocq.github.io/rocq-mcp-evolve/)) — [arXiv:2609.39544](https://arxiv.org/abs/2609.39544) |
+  | [rocq-mcp-evolve](https://github.com/LLM4Rocq/rocq-mcp-evolve) | Minimal MCP server written in OCaml on the Rocq runtime API designed with an evolutionary method |
   | [Rocq Skills](https://github.com/LLM4Rocq/rocq-skills) | Host-agnostic workflow pack (Claude Code, Codex, Gemini CLI, Cursor, …) with prove / review / golf loops, library search, and safety guardrails |
   | [MathComp-Skills](https://github.com/LLM4Rocq/mathcomp-skills) | Agent skill for writing idiomatic MathComp / MathComp-Analysis code |
   | [rocq-ml-toolbox](https://github.com/LLM4Rocq/rocq-ml-toolbox) | Scalable inference server, proof/AST parser, Docker helpers, and safe proof-checking for ML training pipelines |
@@ -19,7 +19,7 @@
 
   | Project | Description |
   |---------|-------------|
-  | [Lean-Rocq-bench](https://github.com/LLM4Rocq/lean-rocq-bench) | 46 problems (from PutnamBench and CombiBench) stated in both Lean 4 / Mathlib and Rocq / MathComp, to compare provers across the two systems on the same problems |
+  | [Lean-Rocq-bench](https://github.com/LLM4Rocq/lean-rocq-bench) | 46 problems (from PutnamBench and CombiBench) stated in both Lean 4 / Mathlib and Rocq / MathComp |
   | [miniF2F-rocq](https://github.com/LLM4Rocq/miniF2F-rocq) | Rocq translation of the miniF2F benchmark (from Lean/Isabelle) — [arXiv:2503.04763](https://arxiv.org/abs/2503.04763) |
   | [Putnam2025-Rocq](https://github.com/LLM4Rocq/Putnam2025-Rocq) | 2025 Putnam Competition — 12/12 problems formalized and proved — [arXiv:2603.20405](https://arxiv.org/abs/2603.20405) |
   | [mathcomp-qbs](https://github.com/LLM4Rocq/mathcomp-qbs) | Rocq / MathComp analysis formalization of Quasi-Borel Spaces (QBS) |
